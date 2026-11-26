@@ -4,60 +4,136 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SteepRap — Богдан, Днепр, Украина</title>
-  <meta name="description" content="SteepRap — ник Богдана из Днепра (Украина). Игры, контент и всякое по чуть-чуть. Также известен как JimBo.">
+  <meta name="description" content="SteepRap — Богдан из Днепра (Украина). Игры, YouTube-канал JimBo. Бывший администратор Arizona RP (GTA 5), ник Jim_Anderson.">
   <meta property="og:title" content="SteepRap — официальный сайт">
-  <meta property="og:description" content="Богдан из Днепра. Игры, контент, проекты. Также JimBo.">
+  <meta property="og:description" content="Богдан из Днепра. Игры, YouTube-канал JimBo.">
   <meta property="og:type" content="profile">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎤</text></svg>">
+  <meta name="theme-color" content="#0b0b14">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎮</text></svg>">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "SteepRap",
-    "alternateName": ["Bogdan", "Богдан", "JimBo"],
+    "alternateName": ["Bogdan", "Богдан", "JimBo", "Jim_Anderson"],
     "url": "https://steeprap.github.io",
     "address": {"@type": "PostalAddress", "addressLocality": "Днепр", "addressCountry": "UA"},
     "sameAs": [
-      "https://youtube.com/@steeprap",
+      "https://youtube.com/@jimBo_TV",
       "https://instagram.com/steeprap",
-      "https://t.me/steeprap",
-      "https://tiktok.com/@steeprap"
+      "https://t.me/steeprap"
     ]
   }
   </script>
   <style>
-    *{box-sizing:border-box}
-    body{margin:0;background:#0d0d12;color:#eee;font-family:system-ui,sans-serif;line-height:1.6;padding:40px 20px}
-    main{max-width:480px;margin:0 auto;text-align:center}
-    h1{font-size:2.6rem;margin:0;letter-spacing:1px}
-    .sub{color:#9aa;margin:6px 0 24px}
-    p{text-align:left;color:#ccd}
-    h2{font-size:1.1rem;margin:32px 0 12px;text-align:left;color:#fff}
-    .links a{display:block;margin:10px 0;padding:14px;background:#1b1b26;color:#fff;text-decoration:none;border-radius:10px;border:1px solid #2a2a3a}
-    .links a:hover{background:#26263a}
-    footer{margin-top:40px;color:#667;font-size:.85rem}
+    *{box-sizing:border-box;margin:0}
+    html{scroll-behavior:smooth}
+    body{
+      min-height:100vh;color:#e8e8f2;line-height:1.65;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      background:#0b0b14;
+      background-image:
+        radial-gradient(600px 400px at 15% -5%,rgba(124,58,237,.35),transparent 60%),
+        radial-gradient(500px 400px at 100% 20%,rgba(6,182,212,.22),transparent 60%),
+        radial-gradient(500px 400px at 0% 100%,rgba(236,72,153,.18),transparent 60%);
+      background-attachment:fixed;
+      padding:48px 18px 40px;
+    }
+    main{max-width:520px;margin:0 auto}
+    .hero{text-align:center;margin-bottom:28px}
+    .avatar{
+      width:104px;height:104px;border-radius:50%;margin:0 auto 18px;
+      display:flex;align-items:center;justify-content:center;
+      font-size:2.8rem;font-weight:800;color:#fff;
+      background:linear-gradient(135deg,#7c3aed,#06b6d4);
+      box-shadow:0 0 0 4px rgba(255,255,255,.08),0 10px 40px rgba(124,58,237,.5);
+    }
+    h1{
+      font-size:2.8rem;font-weight:800;letter-spacing:1px;
+      background:linear-gradient(90deg,#a78bfa,#22d3ee,#f472b6,#a78bfa);
+      background-size:300% 100%;
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+      animation:flow 6s linear infinite;
+    }
+    @keyframes flow{to{background-position:300% 0}}
+    .sub{color:#9aa0b8;margin-top:6px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+    .tag{
+      font-size:.8rem;padding:5px 12px;border-radius:999px;
+      background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:#cfd3ea;
+    }
+    .card{
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:18px;padding:20px 22px;margin-bottom:16px;
+      backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    }
+    .card h2{font-size:1.05rem;margin-bottom:8px;color:#fff;display:flex;align-items:center;gap:8px}
+    .card p{color:#c3c7dd;font-size:.97rem}
+    .card b{color:#fff}
+    .links{display:grid;gap:12px;margin-top:8px}
+    .links a{
+      display:flex;align-items:center;gap:14px;
+      padding:15px 18px;border-radius:14px;text-decoration:none;color:#fff;font-weight:600;
+      background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+      transition:transform .15s,background .15s,border-color .15s;
+    }
+    .links a:hover,.links a:active{transform:translateY(-2px);background:rgba(255,255,255,.11);border-color:rgba(167,139,250,.6)}
+    .ico{
+      width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex:none;
+    }
+    .yt{background:linear-gradient(135deg,#ef4444,#b91c1c)}
+    .ig{background:linear-gradient(135deg,#f59e0b,#ec4899,#8b5cf6)}
+    .tg{background:linear-gradient(135deg,#38bdf8,#0284c7)}
+    .arrow{margin-left:auto;opacity:.5}
+    footer{text-align:center;color:#6b7089;font-size:.82rem;margin-top:30px}
   </style>
 </head>
 <body>
 <main>
-  <h1>SteepRap</h1>
-  <div class="sub">Богдан · Днепр, Украина 🇺🇦</div>
 
-  <p>Я Богдан, в сети известен как <b>SteepRap</b>. Занимаюсь всем понемногу: играми, видео и разными проектами. Для YouTube и TikTok у меня есть второй ник — <b>JimBo</b>.</p>
+  <section class="hero">
+    <div class="avatar">S</div>
+    <h1>SteepRap</h1>
+    <div class="sub">Богдан · Днепр, Украина 🇺🇦</div>
+    <div class="tags">
+      <span class="tag">🎮 Игры</span>
+      <span class="tag">🎬 Видео</span>
+      <span class="tag">JimBo</span>
+      <span class="tag">Jim_Anderson</span>
+    </div>
+  </section>
 
-  <h2>Откуда ник</h2>
-  <p>Ник появился примерно в 2015 году. Я тогда выбирал себе никнейм, и сестра предложила «SteepRap». Как раз в этот момент в моей комнате записывал трек муж сестры, и название показалось мне подходящим. С тех пор оно со мной.</p>
+  <section class="card">
+    <h2>👋 Привет</h2>
+    <p>Я Богдан, в сети известен как <b>SteepRap</b>. Занимаюсь всем понемногу: играми, видео и разными проектами. Мой YouTube-канал называется <b>JimBo</b>.</p>
+  </section>
 
-  <h2>Мои ссылки</h2>
-  <div class="links">
-    <a href="https://youtube.com/@steeprap">YouTube — SteepRap</a>
-    <a href="https://tiktok.com/@steeprap">TikTok — SteepRap</a>
-    <a href="https://instagram.com/steeprap">Instagram</a>
-    <a href="https://t.me/steeprap">Telegram</a>
-    <a href="https://youtube.com/@jimbo">JimBo — YouTube (замени на свою ссылку)</a>
-  </div>
+  <section class="card">
+    <h2>✨ Откуда ник</h2>
+    <p>Ник появился примерно в 2015 году. Я тогда выбирал себе никнейм, и сестра предложила «SteepRap». Как раз в этот момент в моей комнате записывал трек муж сестры, и название показалось мне подходящим. С тех пор оно со мной.</p>
+  </section>
 
-  <footer>© SteepRap</footer>
+  <section class="card">
+    <h2>🕹️ Чем занимаюсь</h2>
+    <p>Играю с 2014 года, на Steam больше 50 игр. На YouTube веду канал <b>JimBo</b>: видео и игровой контент.</p>
+  </section>
+
+  <section class="card">
+    <h2>🚓 Arizona RP (GTA 5)</h2>
+    <p>В игре на проекте Arizona RP (GTA 5 RP) меня знали как <b>Jim_Anderson</b>. С февраля 2023 по февраль 2024 был администратором на сервере Milton.</p>
+  </section>
+
+  <section class="card">
+    <h2>🔗 Мои ссылки</h2>
+    <div class="links">
+      <a href="https://youtube.com/@jimBo_TV"><span class="ico yt">▶</span>YouTube — JimBo<span class="arrow">↗</span></a>
+      <a href="https://instagram.com/steeprap"><span class="ico ig">◎</span>Instagram — SteepRap<span class="arrow">↗</span></a>
+      <a href="https://t.me/steeprap"><span class="ico tg">✈</span>Telegram — SteepRap<span class="arrow">↗</span></a>
+    </div>
+  </section>
+
+  <footer>© SteepRap · Днепр</footer>
 </main>
 </body>
 </html>
